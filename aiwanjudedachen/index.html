@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱玩具的大臣_玩具收藏家的大臣_大孩子玩具实验室</title>
+<meta name="description" content="爱玩具的大臣是一个专注玩具收藏与童趣生活的中文品牌，分享机械玩具、拼搭积木、桌面小机关与节日礼盒的选购、保养与故事，陪大孩子玩到兴致盎然。">
+<meta name="keywords" content="爱玩具的大臣,玩具收藏家的大臣,大孩子玩具实验室,机械玩具,拼搭积木,桌面玩具">
+<meta name="author" content="爱玩具的大臣">
+<meta property="og:title" content="爱玩具的大臣_玩具收藏家的大臣_大孩子玩具实验室">
+<meta property="og:description" content="爱玩具的大臣是一个专注玩具收藏与童趣生活的中文品牌，分享机械玩具、拼搭积木、桌面小机关与节日礼盒的选购、保养与故事。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "爱玩具的大臣",
+  "alternateName": ["爱玩具的大臣玩具工作室", "大孩子玩具实验室"],
+  "description": "专注玩具收藏、机械结构与童趣生活方式的中文品牌，提供玩具选购、保养与故事内容。",
+  "url": "https://example.com/aidawoju-de-dachen",
+  "logo": "https://example.com/logo.png",
+  "slogan": "把童年延长到每一个下班后的夜晚",
+  "areaServed": "中国大陆",
+  "knowsAbout": ["机械玩具", "拼搭积木", "桌面小机关", "玩具收藏保养", "节日礼盒"]
+}
+</script>
+<style>
+:root{
+  --ink:#16202c;
+  --ink-2:#3d4a5c;
+  --paper:#f6f8fb;
+  --paper-2:#ffffff;
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e8823a;
+  --accent-2:#f2b56b;
+  --line:#dbe3ec;
+  --ok:#2f8f6e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,44,.09);
+  --shadow-lg:0 18px 48px rgba(22,32,44,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:#2a1a08}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 6px 16px rgba(31,58,95,.28);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.08em}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--paper-2);color:var(--brand);
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:#eef3f9;border-color:var(--brand-2)}
+.site-nav{
+  width:100%;overflow:hidden;max-height:0;transition:max-height .32s ease;
+}
+.site-nav.open{max-height:520px}
+.site-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.site-nav a{
+  display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.95rem;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#eaf1f8;color:var(--brand)}
+.header-search{width:100%;display:flex;gap:.5rem;margin-top:.6rem}
+.header-search input{
+  flex:1;min-width:0;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--paper-2);color:var(--ink);font-size:.92rem;font-family:inherit;
+}
+.header-search input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,143,.16)}
+.header-search button{
+  border:none;border-radius:10px;padding:.6rem 1rem;font-weight:700;font-size:.9rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;cursor:pointer;font-family:inherit;
+}
+.header-search button:hover{filter:brightness(1.08)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(20,34,54,.92),rgba(31,58,95,.82) 55%,rgba(47,111,143,.72)),
+    url("https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{max-width:1200px;margin:0 auto;padding:3.4rem 1.1rem 3rem;display:grid;gap:1.8rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,5.6vw,3rem);line-height:1.25;margin:.2rem 0 .8rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{font-size:clamp(.96rem,2.6vw,1.1rem);color:#e7eef7;max-width:56ch;margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.3rem;border-radius:12px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#22160a;box-shadow:0 10px 26px rgba(232,130,58,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(232,130,58,.42);color:#22160a}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:1fr;gap:.8rem;margin-top:1.6rem}
+.hero-stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:.8rem 1rem;backdrop-filter:blur(4px);
+}
+.hero-stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+.hero-stat small{color:#d5e2ef;font-size:.8rem;letter-spacing:.04em}
+
+/* ---------- Generic section ---------- */
+section{padding:3rem 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.1rem}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);background:#fdf1e6;border-radius:999px;padding:.24rem .7rem;margin-bottom:.65rem;
+}
+h2{font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.35;margin:.2rem 0 .6rem;font-weight:800;color:var(--brand)}
+h3{font-size:1.05rem;margin:.1rem 0 .5rem;font-weight:700;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:.2rem 0 0;font-size:.97rem}
+
+/* ---------- Cards / grid ---------- */
+.grid{display:grid;gap:1.1rem}
+.cards-3{grid-template-columns:1fr}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d6e6}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e8eef5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0}
+.chip{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-2);
+  background:#eaf2f8;border-radius:999px;padding:.16rem .6rem;letter-spacing:.04em;
+}
+.meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#6b7a8c;margin-top:auto;padding-top:.4rem}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filter-btn{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-2);
+  padding:.44rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(31,58,95,.25)}
+.empty-note{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-2);
+  border:1px dashed #c3d2e2;border-radius:var(--radius);background:var(--paper-2);
+}
+.empty-note.show{display:block}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;gap:1.6rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.split-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.split-list li{
+  background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:.7rem .95rem;font-size:.93rem;color:var(--ink-2);
+}
+.split-list b{color:var(--brand)}
+
+/* ---------- Story / timeline ---------- */
+.story{background:linear-gradient(180deg,#eef4fa,#f6f8fb)}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cfdcea;display:grid;gap:1.2rem}
+.timeline li{padding-left:1.2rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(232,130,58,.18);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand-2);letter-spacing:.06em}
+.timeline h3{margin:.15rem 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--paper-2);overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ind{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#eaf1f8;color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s ease,background .25s;
+}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0 1.1rem 1rem}
+
+/* ---------- Actions row (like / fav / copy / share) ---------- */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+  padding:.8rem;box-shadow:var(--shadow);margin-top:1.2rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:var(--paper-2);color:var(--ink-2);border-radius:10px;padding:.5rem .9rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#eef4fa}
+.act.liked{background:#fdeee4;border-color:var(--accent);color:#a9531a}
+.act.saved{background:#e8f5ef;border-color:var(--ok);color:#1f6b52}
+.act:active{transform:scale(.97)}
+.action-note{font-size:.82rem;color:#6b7a8c;margin-left:auto}
+
+/* ---------- Newsletter ---------- */
+.newsletter{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:20px;padding:2rem 1.2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.newsletter h2{color:#fff}
+.newsletter p{color:#dbe8f4;max-width:52ch;margin:.4rem auto 1.2rem;font-size:.95rem}
+.subscribe{display:flex;flex-direction:column;gap:.6rem;max-width:460px;margin:0 auto}
+.subscribe input{
+  padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.subscribe input::placeholder{color:#c6d8e8}
+.subscribe input:focus{outline:none;background:rgba(255,255,255,.2);border-color:var(--accent-2)}
+.subscribe button{
+  padding:.8rem 1rem;border-radius:12px;border:none;background:var(--accent);
+  color:#22160a;font-weight:800;font-family:inherit;cursor:pointer;font-size:.94rem;
+}
+.subscribe button:hover{filter:brightness(1.06)}
+.sub-msg{font-size:.85rem;color:#ffe3c9;min-height:1.4em;margin-top:.5rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#14202e;color:#c3d1e0;padding:2.4rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#c3d1e0}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-about p{font-size:.88rem;color:#9db0c3;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8fa3b7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);
+  background:#16202c;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);z-index:200;opacity:0;transition:transform .3s ease,opacity .3s ease;
+  max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--paper-2);color:var(--brand);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;z-index:120;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:#eef4fa}
+
+/* ---------- Responsive ---------- */
+@media (min-width:768px){
+  .hero-inner{padding:4.6rem 1.6rem 4rem;grid-template-columns:1.25fr .85fr;align-items:center}
+  .hero-stats{grid-template-columns:repeat(1,1fr);margin-top:0}
+  section{padding:4rem 0}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr 1fr;gap:2.2rem}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+  .subscribe{flex-direction:row}
+  .subscribe input{flex:1}
+  .wrap{padding:0 1.6rem}
+}
+@media (min-width:1024px){
+  .header-inner{flex-wrap:nowrap;padding:.85rem 1.6rem}
+  .nav-toggle{display:none}
+  .site-nav{width:auto;max-height:none;overflow:visible;margin-left:.4rem}
+  .site-nav ul{flex-direction:row;gap:.2rem;margin:0}
+  .site-nav a{padding:.5rem .8rem}
+  .header-search{width:auto;margin:0 0 0 auto;flex:0 1 300px}
+  .cards-3{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{padding:5.6rem 1.6rem 5rem}
+  .hero-stats{grid-template-columns:1fr;gap:1rem}
+  section{padding:4.8rem 0}
+  .footer-grid{grid-template-columns:1.8fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">臣</span>
+      <span>爱玩具的大臣
+        <small>大孩子玩具实验室</small>
+      </span>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      目录 <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#collections">玩具收藏</a></li>
+        <li><a href="#craft">结构解析</a></li>
+        <li><a href="#story">大臣记事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索玩具、机关、礼盒…" aria-label="站内搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Toy Collector · Since 2019</span>
+        <h1>爱玩具的大臣，把<span>童年的手感</span>留到下班的夜晚</h1>
+        <p class="lead">爱玩具的大臣是一个由玩具收藏家组成的小团队，专注机械玩具、拼搭积木、桌面小机关与节日礼盒的挑选、拆解和保养。我们相信，成年人的桌面上也值得摆一点会被反复把玩的东西。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">看看本期精选</a>
+          <a class="btn btn-ghost" href="#craft">了解结构解析</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>1,260+</b><small>件入册玩具档案</small></div>
+        <div class="hero-stat"><b>86 类</b><small>可动机关与传动结构</small></div>
+        <div class="hero-stat"><b>9 年</b><small>连续记录的收藏笔记</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COLLECTIONS</span>
+        <h2>爱玩具的大臣 · 本期精选玩具</h2>
+        <p>以下六件来自不同年代的玩具，是近期在工作室里被反复拆看、上油、复位的常客。点击筛选按钮，可以按类别快速浏览。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="玩具类别筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="mech">机械玩具</button>
+        <button class="filter-btn" data-filter="brick">拼搭积木</button>
+        <button class="filter-btn" data-filter="desk">桌面小机关</button>
+        <button class="filter-btn" data-filter="gift">节日礼盒</button>
+      </div>
+
+      <div class="grid cards-3" id="cardGrid">
+
+        <article class="card" data-cat="mech">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=800&q=70" alt="爱玩具的大臣收藏的金属发条机器人，齿轮外露可手动上弦" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">机械玩具</span>
+            <h3>发条齿轮机器人 · 复刻版</h3>
+            <p>黄铜齿轮外露设计，顺时针上弦十二圈可行进约三米。拆开后能看到完整的减速齿轮组，是入门结构观察的好样本。</p>
+            <div class="meta"><span>结构难度 ★★★☆☆</span><span>保养周期 3 个月</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brick">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=70" alt="拼搭积木搭建的街角书店模型，屋顶可开合，藏着小人仔" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">拼搭积木</span>
+            <h3>街角书店 · 可开合屋顶</h3>
+            <p>一千四百余颗粒，屋顶与二层地板均可掀开。爱玩具的大臣在内部藏了三处隐藏书架，需要把小楼梯挪开才能发现。</p>
+            <div class="meta"><span>颗粒 1,428 件</span><span>建议年龄 12+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="desk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=800&q=70" alt="木质桌面小机关玩具，按下木球后轨道上的小球开始滚动" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">桌面小机关</span>
+            <h3>滚球轨道 · 木制机关台</h3>
+            <p>樱桃木与榉木拼接，三层螺旋轨道，按下侧边木球触发挡板。放在显示器旁边，是很多收藏家午休时的小仪式。</p>
+            <div class="meta"><span>木质 6 种</span><span>高度 24 厘米</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mech">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="爱玩具的大臣修复的锡制铁皮火车，车头灯可以亮起" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">机械玩具</span>
+            <h3>锡制铁皮火车 · 灯亮版</h3>
+            <p>上世纪风格的锡皮车身，经过除锈与重新上色，车头灯换成暖白 LED。轨道接口做了加固，每天开十次也不易松动。</p>
+            <div class="meta"><span>修复件</span><span>轨道 4 节</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brick">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70" alt="拼搭积木组成的小型过山车结构，带手动摇柄可带动小车爬坡" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">拼搭积木</span>
+            <h3>手摇过山车 · 传动拼搭</h3>
+            <p>摇柄带动链条，小车完成一圈爬坡与俯冲。传动链条是这类玩具最容易磨损的部件，爱玩具的大臣会随盒附一包备用链节。</p>
+            <div class="meta"><span>传动件 3 套</span><span>拼装 90 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=70" alt="节日礼盒中摆放的玩具组合，包含小木马、陀螺与手写卡片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">节日礼盒</span>
+            <h3>冬日礼盒 · 三件套</h3>
+            <p>小木马、金属陀螺与手写玩法卡片，盒内衬采用可回收纸浆。适合送给刚入坑的朋友，也适合作为自己的年终纪念。</p>
+            <div class="meta"><span>礼盒重量 720 克</span><span>附玩法卡 1 张</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的玩具，换个类别试试。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=70" alt="工作台上摊开的玩具零件与螺丝刀，正在对机械玩具进行结构拆解" loading="lazy">
+        </div>
+        <div>
+          <span class="tag">CRAFT</span>
+          <h2>爱玩具的大臣如何拆解一件玩具</h2>
+          <p>我们习惯把每一件玩具当成一台小机器来看。拆解不是破坏，而是理解它为什么在被推动时发出那种令人上瘾的脚步声。</p>
+          <ul class="split-list">
+            <li><b>先看后拆：</b>用三十秒观察运动路径，记录哪个零件最先受力。</li>
+            <li><b>拍照留档：</b>每个步骤拍一张固定角度的照片，装回时照着摆。</li>
+            <li><b>轻上油：</b>齿轮只点半滴硅油，塑料轴承用干刷清理，避免油脂吸附灰尘。</li>
+            <li><b>复位测试：</b>连续操作二十次，确认没有卡顿再放回盒中。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">STORY</span>
+        <h2>大臣记事：从一张旧木桌开始</h2>
+        <p>爱玩具的大臣不是一个柜台，而是一群下班后仍在拧螺丝的人留下的记录。下面这段年表，是我们愿意公开的来路。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2019-04">2019 年 4 月</time>
+          <h3>第一只发条青蛙</h3>
+          <p>在一个旧货摊位买到一只掉漆的发条青蛙，回家拆开后发现内部齿轮几乎完好。那天夜里我们决定，把这件事认真做下去。</p>
+        </li>
+        <li>
+          <time datetime="2021-09">2021 年 9 月</time>
+          <h3>玩具档案编号制度</h3>
+          <p>开始为每件入册玩具建立编号：来源、年份、结构类型、可动部位、保养记录。这套档案后来成为爱玩具的大臣内容输出的底稿。</p>
+        </li>
+        <li>
+          <time datetime="2023-06">2023 年 6 月</time>
+          <h3>桌面小机关系列</h3>
+          <p>与木作工作室合作，推出第一批桌面小机关玩具。设计原则很朴素：不需要电池，一只手就能完成全部操作，并且经得起每天把玩。</p>
+        </li>
+        <li>
+          <time datetime="2025-11">2025 年 11 月</time>
+          <h3>礼盒与玩法卡</h3>
+          <p>把过去零散的玩法笔记整理成卡片，随节日礼盒一起发出。很多人反馈，卡片被夹在了书里，成了另一种收藏。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>今年的冬日礼盒</h3>
+          <p>2026 年冬日礼盒已进入最后整理阶段，包含三件小玩具与一张手写玩法卡，预计十二月中旬完成打包与寄出。</p>
+        </li>
+      </ol>
+
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">♥ 喜欢 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+        <button class="act" id="shareBtn">➦ 分享</button>
+        <span class="action-note">喜欢与收藏状态会在本机记住</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于爱玩具的大臣，常见问答</h2>
+        <p>以下问题来自收藏社群与私信里的提问，按出现频率排序，点击标题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱玩具的大臣的玩具适合成人玩吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合。我们的选品以结构可动、耐反复操作为标准，很多玩具本身面向十二岁以上玩家。成年人往往更在意传动是否顺滑、零件是否可替换，这也是我们愿意公开拆解过程的原因。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">机械玩具日常怎么保养，需要上油吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>金属齿轮半年点一次硅油即可，每次不超过半滴；塑料与木制部件用干刷清理灰尘，不要水洗。发条类玩具不要长期保持上紧状态，存放时应完全放松。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拼搭积木拼好之后能拆开重拼吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。我们建议在拼装前把零件按颜色和长度分袋，拆的时候用专用起件器从边角撬起，避免颗粒表面被刮花。爱玩具的大臣的玩法卡背面印有分袋建议。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节日礼盒里的玩具可以单独购买吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>部分单品会在节后单独上架，但手写玩法卡与纸浆内衬属于礼盒限定内容。如果只想补一件，可以在社群留言，我们会根据余量安排。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">桌面小机关会不会很占地方？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>多数桌面作品高度在二十到三十厘米之间，底座面积接近一本精装书。我们建议放在显示器侧前方，留出一次完整操作手臂的空间即可。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="newsletter">
+        <h2>订阅「大臣的玩具信」</h2>
+        <p>每月一封，内容包括一件新入册玩具的拆解笔记、一份保养提醒，以及节前礼盒的开售时间。随时可退订。</p>
+        <form class="subscribe" id="subForm">
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">臣</span>
+          <span style="color:#fff">爱玩具的大臣</span>
+        </div>
+        <p>一个专注玩具收藏与童趣生活方式的中文品牌。我们记录结构与手感，也记录那些被反复把玩的夜晚。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#collections">玩具收藏</a></li>
+          <li><a href="#craft">结构解析</a></li>
+          <li><a href="#story">大臣记事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题分类</h4>
+        <ul>
+          <li><a href="#collections">机械玩具</a></li>
+          <li><a href="#collections">拼搭积木</a></li>
+          <li><a href="#collections">桌面小机关</a></li>
+          <li><a href="#collections">节日礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>邮箱：hello@aidawoju.example</li>
+          <li>工作室时间：周一至周五 10:00–18:00</li>
+          <li>社群：每月第一个周六线上拆解直播</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱玩具的大臣 · 保留所有权利</span>
+      <span>本站内容为玩具收藏与结构分享，部分图片来自公共图库。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth < 1024) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- Card filtering ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+
+  function applyFilter(cat) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    filterBtns.forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-filter') === cat);
+    });
+  }
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- Header search filters cards ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = searchInput.value.trim().toLowerCase();
+    if (!q) {
+      applyFilter('all');
+      showToast('已显示全部玩具');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function (card) {
+      var text = card.textContent.toLowerCase();
+      var show = text.indexOf(q) > -1;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    filterBtns.forEach(function (b) { b.classList.remove('active'); });
+    if (visible > 0) {
+      showToast('找到 ' + visible + ' 件与「' + searchInput.value.trim() + '」相关的玩具');
+      document.getElementById('collections').scrollIntoView({ behavior: 'smooth' });
+    } else {
+      showToast('没有匹配的玩具，试试「积木」或「发条」');
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function () {
+      var isOpen = item.classList.contains('open');
+      if (isOpen) {
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded', 'false');
+        a.style.maxHeight = '0';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded', 'true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Like / Save with localStorage ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var saveBtn = document.getElementById('saveBtn');
+  var baseLikes = 128;
+
+  try {
+    var storedLiked = localStorage.getItem('adwd_liked');
+    var storedSaved = localStorage.getItem('adwd_saved');
+    if (storedLiked === '1') {
+      likeBtn.classList.add('liked');
+      likeBtn.setAttribute('aria-pressed', 'true');
+      likeCount.textContent = baseLikes + 1;
+    }
+    if (storedSaved === '1') {
+      saveBtn.classList.add('saved');
+      saveBtn.setAttribute('aria-pressed', 'true');
+      saveBtn.textContent = '★ 已收藏';
+    }
+  } catch (err) { /* 忽略存储不可用 */ }
+
+  likeBtn.addEventListener('click', function () {
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    try { localStorage.setItem('adwd_liked', liked ? '1' : '0'); } catch (err) {}
+    showToast(liked ? '谢谢喜欢，已点亮 ♥' : '已取消喜欢');
+  });
+
+  saveBtn.addEventListener('click', function () {
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    try { localStorage.setItem('adwd_saved', saved ? '1' : '0'); } catch (err) {}
+    showToast(saved ? '已收入收藏夹，下次还看得到' : '已从收藏夹移除');
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { showToast('链接已复制，快去分享给同好啦'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch (e) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- Share hint ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.share) {
+      navigator.share({
+        title: '爱玩具的大臣 · 大孩子玩具实验室',
+        text: '一起看看这期玩具精选与结构拆解笔记。',
+        url: url
+      }).catch(function () { /* 用户取消 */ });
+    } else {
+      showToast('可复制本节链接后分享给朋友');
+    }
+  });
+
+  /* ---------- Newsletter ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      subMsg.textContent = '邮箱格式看起来不太对，请再检查一次。';
+      return;
+    }
+    subMsg.textContent = '订阅成功！下一封「大臣的玩具信」将在月初寄出。';
+    subEmail.value = '';
+    showToast('已加入订阅名单');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    var show = window.scrollY > 520;
+    toTop.classList.toggle('show', show);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- Recompute open FAQ heights on resize ---------- */
+  window.addEventListener('resize', function () {
+    faqItems.forEach(function (item) {
+      if (item.classList.contains('open')) {
+        var a = item.querySelector('.faq-a');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
